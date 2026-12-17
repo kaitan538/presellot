@@ -323,7 +323,6 @@
   const modelo = { nome: C.nomeCurto, cor: C.corModelo, foto: C.foto };
   const quem = id => id === 'modelo' ? modelo : (C.membros[id] || { nome: id, cor: '#65aadd' });
 
-  // Pré-carrega imagens
   [C.foto, ...Object.values(C.membros).map(m => m.foto), ...mensagens.map(m => m.imagem)]
     .filter(Boolean).forEach(u => { const im = new Image(); im.src = u; });
 
@@ -341,7 +340,6 @@
 
   const btn = $('ctaBtn');
 
-  // === IDIOMA ===
   let idioma = 'pt';
   let headerSub = '';
   function aplicarIdioma(lang) {
@@ -361,7 +359,6 @@
     btn.textContent = L.botao;
   }
 
-  // ===== REDIRECIONADOR GEOGRÁFICO + IDIOMA =====
   btn.href = C.linkBrasil || C.linkExterior || '#';
   function aplicarDestino(link) { if (link) btn.href = link; }
   function aplicar(isBR) {
@@ -392,7 +389,7 @@
         if (!r.ok) continue;
         const cc = (api.pick(await r.json()) || '').toUpperCase();
         if (cc) return cc;
-      } catch (_) { /* tenta a próxima */ }
+      } catch (_) {}
     }
     return '';
   }
@@ -406,9 +403,10 @@
   let lockShown = false, redirectHandle = null;
   const autoSec = Math.max(0, parseInt(C.segundosParaRedirecionar || 0, 10) || 0);
 
-  function cancelRedirect() {
-    if (redirectHandle) { clearInterval(redirectHandle); redirectHandle = null; }
-    $('ctaTimer').hidden = true;
+  function irParaDestino() {
+    const link = btn.href;
+    if (!link || link === '#') return;
+    try { window.top.location.href = link; } catch (_) { window.location.href = link; }
   }
 
   function startRedirect() {
@@ -421,7 +419,7 @@
       restante -= 1;
       if (restante <= 0) {
         clearInterval(redirectHandle); redirectHandle = null;
-        try { window.top.location.href = btn.href; } catch (_) { window.location.href = btn.href; }
+        irParaDestino();
       } else {
         countEl.textContent = restante;
       }
@@ -436,10 +434,14 @@
   }
 
   $('ctaCancel').addEventListener('click', () => {
-    cancelRedirect();
     $('tgLock').classList.remove('on');
   });
-  btn.addEventListener('click', cancelRedirect);
+
+  btn.addEventListener('click', (e) => {
+    e.preventDefault();
+    if (redirectHandle) { clearInterval(redirectHandle); redirectHandle = null; }
+    irParaDestino();
+  });
 
   let lastSender = null;
   function addMessage(msg) {

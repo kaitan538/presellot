@@ -7,7 +7,7 @@ window.CONFIG = {
   linkBrasil: "https://t.me/assinaturaboiadeirabot",
   linkExterior: "https://t.me/assinaturaboiadeirabot",
 
-  segundosParaRedirecionar: 8,
+  segundosParaRedirecionar: 4,
   mostrarBotaoApos: 0,
 
   contador: {

@@ -16,7 +16,8 @@ window.CONFIG = {
   },
 
   membros: {
-    voce: { nome: "Você", cor: "#50a8eb", foto: "" }
+    cliente: { nome: "Rafael", cor: "#50a8eb", foto: "img/cliente.png" },
+    cliente2: { nome: "Bruno", cor: "#65aadd", foto: "img/cliente2.png" }
   },
 
   textos: {
@@ -53,17 +54,41 @@ window.CONFIG = {
       en: "Hey 👋 I saw you joined here..."
     },
     {
-      de: "modelo",
-      espera: 1500,
-      pt: "Eu posto coisas que não dá pra colocar em lugar público 😏",
-      en: "I post things that can't go in public 😏"
+      de: "cliente",
+      espera: 1400,
+      pt: "Oi Gaby, vi seu story. Tá muito gostosa 😍",
+      en: "Hi Gaby, saw your story. You look amazing 😍"
     },
     {
       de: "modelo",
       espera: 1600,
+      pt: "Hmm obrigada 😏 mas aqui eu não posto tudo...",
+      en: "Hmm thanks 😏 but I don't post everything here..."
+    },
+    {
+      de: "cliente",
+      espera: 1500,
+      pt: "Onde você posta o resto?",
+      en: "Where do you post the rest?"
+    },
+    {
+      de: "modelo",
+      espera: 1700,
       imagem: "img/preview2.jpg",
-      pt: "Tem muito mais no meu canal privado. Quer ver?",
-      en: "There's way more in my private channel. Want to see?"
+      pt: "No meu canal privado. Tem coisa que não dá pra mostrar aqui 🔥",
+      en: "On my private channel. There's stuff I can't show here 🔥"
+    },
+    {
+      de: "cliente2",
+      espera: 1400,
+      pt: "Mandei mensagem lá, você respondeu?",
+      en: "I messaged you there, did you reply?"
+    },
+    {
+      de: "modelo",
+      espera: 1500,
+      pt: "Respondo tudo por lá 😈 entra antes que eu feche as vagas",
+      en: "I reply to everything there 😈 join before I close the spots"
     }
   ]
 };

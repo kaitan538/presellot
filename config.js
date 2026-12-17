@@ -60,6 +60,12 @@ window.CONFIG = {
     },
     {
       de: "modelo",
+      espera: 1600,
+      pt: "Vou mandar uma previa do que vocês vão ver dentro do GRUPO VIP 😈",
+      en: "I'll send a preview of what you'll see inside the VIP GROUP 😈"
+    },
+    {
+      de: "modelo",
       espera: 1800,
       imagem: "preview1.png",
       pt: "Tem coragem de me chupar todinha? 👀",

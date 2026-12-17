@@ -61,7 +61,7 @@ window.CONFIG = {
     {
       de: "modelo",
       espera: 1800,
-      imagem: "preview1.jpg",
+      imagem: "preview1.png",
       pt: "Tem coragem de me chupar todinha? 👀",
       en: "Got the guts to eat me up? 👀"
     },

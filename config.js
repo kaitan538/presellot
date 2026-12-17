@@ -66,13 +66,6 @@ window.CONFIG = {
       en: "Got the guts to eat me up? 👀"
     },
     {
-      de: "modelo",
-      espera: 1500,
-      imagem: "img/preview1.jpg",
-      pt: "Tem coragem de me chupar todinha? 👀",
-      en: "Got the guts to eat me up? 👀"
-    },
-    {
       de: "junior",
       espera: 1400,
       pt: "slccc muito gostosa, ja to entrando pro VIP",

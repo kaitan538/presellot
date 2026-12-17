@@ -1,5 +1,5 @@
 window.CONFIG = {
-  name: "Gaby Lopez - OFICIAL🔥",
+  name: "Boiadeira 🤠 - OFICIAL🔥",
   nomeCurto: "Gaby",
   corModelo: "#a695e7",
   foto: "img/avatar.png",

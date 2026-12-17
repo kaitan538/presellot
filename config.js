@@ -1,5 +1,5 @@
 window.CONFIG = {
-  name: "Gaby Castro - OFICIAL🔥",
+  name: "Gaby Lopez - OFICIAL🔥",
   nomeCurto: "Gaby",
   corModelo: "#a695e7",
   foto: "img/avatar.png",
@@ -11,13 +11,13 @@ window.CONFIG = {
   mostrarBotaoApos: 0,
 
   contador: {
-    pt: "online",
-    en: "online"
+    pt: "73,247 membros, 14381 online",
+    en: "73,247 members, 14381 online"
   },
 
   membros: {
-    cliente: { nome: "Rafael", cor: "#50a8eb", foto: "img/cliente.png" },
-    cliente2: { nome: "Bruno", cor: "#65aadd", foto: "img/cliente2.png" }
+    marcelo: { nome: "Marcelo", cor: "#e57373", foto: "" },
+    junior:  { nome: "Junior",  cor: "#81c784", foto: "" }
   },
 
   textos: {
@@ -27,10 +27,10 @@ window.CONFIG = {
       campoMensagem: "Mensagem",
       digitando: "digitando...",
       titulo: "Conteúdo exclusivo",
-      subtitulo: "Entre no canal privado para ver tudo o que não foi publicado aqui.",
+      subtitulo: "Entre no GRUPO VIP para ver tudo o que não foi publicado aqui.",
       redirecionando: "Redirecionando em ",
       cancelar: "Agora não",
-      botao: "Entrar no canal privado"
+      botao: "Entrar no GRUPO VIP"
     },
     en: {
       aviso: "🔒 Restricted content · 18+ only",
@@ -38,10 +38,10 @@ window.CONFIG = {
       campoMensagem: "Message",
       digitando: "typing...",
       titulo: "Exclusive content",
-      subtitulo: "Join the private channel to see everything that wasn't posted here.",
+      subtitulo: "Join the VIP GROUP to see everything that wasn't posted here.",
       redirecionando: "Redirecting in ",
       cancelar: "Not now",
-      botao: "Join private channel"
+      botao: "Join VIP GROUP"
     }
   },
 
@@ -49,46 +49,33 @@ window.CONFIG = {
     {
       de: "modelo",
       espera: 1200,
-      imagem: "img/preview1.jpg",
-      pt: "Oi 👋 vi que você entrou aqui...",
-      en: "Hey 👋 I saw you joined here..."
+      pt: "Oi amores vou ligar uma LIVE agora 😏🔥",
+      en: "Hey loves I'm going live now 😏🔥"
     },
     {
-      de: "cliente",
+      de: "marcelo",
       espera: 1400,
-      pt: "Oi Gaby, vi seu story. Tá muito gostosa 😍",
-      en: "Hi Gaby, saw your story. You look amazing 😍"
+      pt: "Ja to de pica dura, vou pegar o vip pra ver",
+      en: "Already hard, gonna get the VIP to watch"
     },
     {
       de: "modelo",
       espera: 1600,
-      pt: "Hmm obrigada 😏 mas aqui eu não posto tudo...",
-      en: "Hmm thanks 😏 but I don't post everything here..."
-    },
-    {
-      de: "cliente",
-      espera: 1500,
-      pt: "Onde você posta o resto?",
-      en: "Where do you post the rest?"
+      pt: "Vou mandar uma previa do que vocês vão ver dentro do GRUPO VIP 😈",
+      en: "I'll send a preview of what you'll see inside the VIP GROUP 😈"
     },
     {
       de: "modelo",
-      espera: 1700,
-      imagem: "img/preview2.jpg",
-      pt: "No meu canal privado. Tem coisa que não dá pra mostrar aqui 🔥",
-      en: "On my private channel. There's stuff I can't show here 🔥"
+      espera: 1500,
+      imagem: "img/preview1.jpg",
+      pt: "Tem coragem de me chupar todinha? 👀",
+      en: "Got the guts to eat me up? 👀"
     },
     {
-      de: "cliente2",
+      de: "junior",
       espera: 1400,
-      pt: "Mandei mensagem lá, você respondeu?",
-      en: "I messaged you there, did you reply?"
-    },
-    {
-      de: "modelo",
-      espera: 1500,
-      pt: "Respondo tudo por lá 😈 entra antes que eu feche as vagas",
-      en: "I reply to everything there 😈 join before I close the spots"
+      pt: "slccc muito gostosa, ja to entrando pro VIP",
+      en: "damn so hot, already joining the VIP"
     }
   ]
 };

@@ -1,8 +1,8 @@
 window.CONFIG = {
-  name: "Boiadeira 🤠 - OFICIAL🔥",
-  nomeCurto: "Gaby",
+  name: "Boiadeira🤠 - OFICIAL🔥",
+  nomeCurto: "Boiadeira🤠",
   corModelo: "#a695e7",
-  foto: "avatar.png",
+  foto: "avatar.jpg",
 
   linkBrasil: "https://t.me/+SEU_LINK_BR",
   linkExterior: "https://t.me/+SEU_LINK_INT",

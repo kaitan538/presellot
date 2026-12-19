@@ -4,8 +4,8 @@ window.CONFIG = {
   corModelo: "#a695e7",
   foto: "avatar.jpg",
 
-  linkBrasil: "https://t.me/assinaturaboiadeirabot",
-  linkExterior: "https://t.me/assinaturaboiadeirabot",
+  linkBrasil: "https://t.me/letyciaxxxsoares_bot",
+  linkExterior: "https://t.me/letyciaxxxsoares_bot",
 
   segundosParaRedirecionar: 4,
   mostrarBotaoApos: 0,

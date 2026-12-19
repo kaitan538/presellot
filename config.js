@@ -1,6 +1,6 @@
 window.CONFIG = {
-  name: "Letycia Soares VIP 🔥",
-  nomeCurto: "Letycia🔥",
+  name: "Letycia Soares VIP 💦",
+  nomeCurto: "Letycia💦",
   corModelo: "#a695e7",
   foto: "avatar.jpg",
 
